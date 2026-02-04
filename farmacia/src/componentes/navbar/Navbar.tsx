@@ -4,12 +4,10 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 bg-white shadow-md">
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        {/* Logo / Título */}
         <h1 className="text-2xl font-bold text-green-700">
           Farmácia
         </h1>
 
-        {/* Menu */}
         <ul className="flex gap-8 font-medium">
           <li>
             <NavLink
@@ -28,7 +26,7 @@ export function Navbar() {
 
           <li>
             <NavLink
-              to="/produtos"
+              to="/categorias"
               className={({ isActive }) =>
                 `transition-colors ${
                   isActive
@@ -37,22 +35,7 @@ export function Navbar() {
                 }`
               }
             >
-              Produtos
-            </NavLink>
-          </li>
-
-          <li>
-            <NavLink
-              to="/contato"
-              className={({ isActive }) =>
-                `transition-colors ${
-                  isActive
-                    ? "text-green-700 border-b-2 border-green-700"
-                    : "text-gray-600 hover:text-green-600"
-                }`
-              }
-            >
-              Contato
+              Categorias
             </NavLink>
           </li>
         </ul>
